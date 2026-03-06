@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Cadastro de Filmes 🎞️</h1>
+        
+        <div>
+            <button onclick="abrirModal()">+ Novo Filme</button>
+            <a href="../Home/index.html" class="btn-home">🏠 Home</a>
+        </div>
+    </header>
+
+<main>
+    <div class="filtro">
+        <label for="filtroGenero">Filtrar por gênero:</label>
+        
+        <select id="filtroGenero" onchange="filtrarGenero()">
+            <option value="">Todos</option>
+            <option value="Ação">Ação</option>
+            <option value="Suspense">Suspense</option>
+            <option value="Ficção">Ficção</option>
+        </select>
+    </div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Capa</th>
+                <th>Nome</th>
+                <th>Gênero</th>
+                <th>Ano</th>
+                <th>Classificação</th>
+                <th>Produtora</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        
+        <tbody id="dados">
+            <tr id="mensagem-vazia">
+                <td colspan="7">🎬 Nenhum filme cadastrado</td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2>Novo Filme</h2>
+        <input type="text" id="capa" placeholder="20.jpg">
+        <input type="text" id="nome" placeholder="Nome do Filme">
+        <input type="text" id="genero" placeholder="Gênero">
+        <input type="text" id="classificacao" placeholder="Classificação">
+        <input type="text" id="produtora" placeholder="Produtora">
+        <input type="date" id="Ano">
+        
+        <div class="modal-buttons">
+            <button onclick="salvarFilme()">Salvar</button>
+            <button onclick="fecharModal()">Cancelar</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
